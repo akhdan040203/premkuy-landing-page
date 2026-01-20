@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PremkuyWeb - Jasa Pembuatan Website Profesional</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body class="bg-black text-white">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-35 top-0 bg-black/80 backdrop-blur-lg border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="flex items-center">
+                        <img src="/src/img/Logo.png" alt="Logo" class="h-18 w-auto rounded-full">
+                        <span class="text-2xl font-800 tracking-tighter text-sky-500 font-semibold">Premkuy<span
+                                class="text-white">Web</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:space-x-8">
+                    <a href="#home"
+                        class="text-slate-300 hover:text-primary transition-colors cursor-pointer">Beranda</a>
+                    <a href="#about"
+                        class="text-slate-300 hover:text-primary transition-colors cursor-pointer">Tentang</a>
+                    <a href="pricing.html"
+                        class="text-slate-300 hover:text-primary transition-colors cursor-pointer">Harga</a>
+                    <a href="#portfolio"
+                        class="text-slate-300 hover:text-primary transition-colors cursor-pointer">Portofolio</a>
+                    <a href="https://wa.me/6289502614446"
+                        class="text-slate-300 hover:text-primary transition-colors cursor-pointer">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="https://wa.me/6289502614446"
+                        class="button hidden lg:block btn-primary py-2 px-6 text-sm">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden bg-black">
+        <div id="vanta-bg" class="absolute inset-0 z-0"></div>
+        <!-- Gradient Overlay untuk transisi mulus -->
+        <div
+            class="absolute inset-0 z-[1] bg-gradient-to-b from-transparent via-transparent to-black pointer-events-none">
+        </div>
+
+        <div class="relative z-10 text-left px-6 sm:px-12 md:px-24 lg:px-32 max-w-5xl py-32">
+            <span
+                class="inline-block py-1 px-3 mb-6 rounded-full bg-primary/10 text-primary font-semibold text-sm tracking-wider uppercase">Future
+                Generation Agency</span>
+            <h1 class="text-5xl md:text-7xl font-800 text-white mb-6 leading-tight font-semibold">Bangun Website Impian
+                Anda Bersama
+                PremkuyWeb</h1>
+            <h2 class="text-xl md:text-2xl text-slate-300 mb-10 max-w-2xl">Kami menghadirkan solusi digital yang
+                inovatif, modern, dan performa tinggi untuk bisnis Anda di era teknologi.</h2>
+            <div class="flex flex-col sm:flex-row items-start justify-start gap-4">
+                <a href="#portfolio" class="btn-primary w-full sm:w-auto text-center">Lihat Portofolio</a>
+                <a href="https://wa.me/6289502614446" class="btn-secondary w-full sm:w-auto text-center">Konsultasi
+                    Gratis</a>
+            </div>
+        </div>
+        <!-- Scroll Down Mouse -->
+        <!-- Scroll Down Mouse -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 hidden md:block z-20">
+            <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center p-1">
+                <div class="w-1 h-2 bg-white/50 rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-black relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 sm:px-12 md:px-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-10 -left-10 w-32 h-32 bg-primary/20 rounded-full blur-3xl">
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-800 text-white mb-8 leading-tight">Membangun
+                        Masa
+                        Depan Digital
+                        Bersama <span class="text-primary italic">Premkuyweb</span></h2>
+                    <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                        Kami adalah tim kreatif dan teknis yang berdedikasi untuk menghadirkan solusi website kelas
+                        dunia. Sejak didirikan, misi kami adalah memberdayakan bisnis melalui teknologi web yang
+                        inovatif, cepat, dan aman.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary shrink-0 border border-primary/20">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-xl mb-1">Performa Tinggi</h4>
+                                <p class="text-slate-500">Website yang kami bangun dioptimalkan untuk kecepatan dan
+                                    pengalaman pengguna maksimal.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-sky-500/10 flex items-center justify-center text-sky-500 shrink-0 border border-sky-500/20">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-xl mb-1">Keamanan Terjamin</h4>
+                                <p class="text-slate-500">Kami menerapkan standar keamanan terbaru untuk melindungi aset
+                                    digital dan data pelanggan Anda.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group">
+                    <div
+                        class="absolute inset-0 bg-primary/20 rounded-[2rem] blur-2xl group-hover:bg-primary/30 transition-all duration-500">
+                    </div>
+                    <div class="relative bg-neutral-900 border border-white/10 p-8 rounded-[2rem] shadow-2xl">
+                        <div class="grid grid-cols-1 gap-6">
+                            <div
+                                class="p-6 bg-black/50 rounded-2xl border border-white/5 flex items-center space-x-6 group/item hover:border-primary/30 transition-colors">
+                                <div class="text-4xl font-800 text-sky-500">98%</div>
+                                <div class="text-slate-400 text-sm font-semibold uppercase tracking-wider text-left">
+                                    Kepuasan<br>Klien</div>
+                            </div>
+                            <div
+                                class="p-6 bg-black/50 rounded-2xl border border-white/5 flex items-center space-x-6 group/item hover:border-purple-500/30 transition-colors">
+                                <div class="text-4xl font-800 text-purple-400">5+</div>
+                                <div class="text-slate-400 text-sm font-semibold uppercase tracking-wider text-left">
+                                    Tahun<br>Pengalaman</div>
+                            </div>
+                            <div
+                                class="p-6 bg-black/50 rounded-2xl border border-white/5 flex items-center space-x-6 group/item hover:border-green-500/30 transition-colors">
+                                <div class="text-4xl font-800 text-green-400">24/7</div>
+                                <div class="text-slate-400 text-sm font-semibold uppercase tracking-wider text-left">
+                                    Support<br>Teknis</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="portfolio" class="pb-24 pt-0 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-800 text-white mb-4">Portofolio Unggulan</h2>
+                <div class="w-20 h-1.5 bg-primary mx-auto rounded-full mb-6"></div>
+                <p class="text-slate-400 max-w-2xl mx-auto">Lihat beberapa hasil karya yang telah
+                    kami buat untuk klien-klien kami dari berbagai industri.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Card 1 -->
+                <div
+                    class="group relative bg-neutral-900 border border-white/5 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"
+                            alt="E-Commerce Project"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-white">TrendStore E-commerce</h3>
+                            <span
+                                class="px-3 py-1 bg-sky-900/40 text-sky-500 text-xs font-bold rounded-full uppercase">E-com</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 line-clamp-2">Platform belanja modern dengan
+                            fitur Real-time Stock dan Payment Gateway terintegrasi.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Card 2 -->
+                <div
+                    class="group relative bg-white dark:bg-neutral-900 border border-slate-200 dark:border-white/5 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                            alt="SaaS Project"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold dark:text-white">CloudTask SaaS</h3>
+                            <span
+                                class="px-3 py-1 bg-purple-100 text-purple-600 dark:bg-purple-900/30 dark:text-purple-400 text-xs font-bold rounded-full uppercase">SaaS</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">Aplikasi manajemen proyek
+                            berbasis cloud dengan dashboard interaktif dan kustomisasi penuh.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Card 3 -->
+                <div
+                    class="group relative bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=800&q=80"
+                            alt="Company Profile"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold dark:text-white">NexGen Architecture</h3>
+                            <span
+                                class="px-3 py-1 bg-green-100 text-green-600 dark:bg-green-900/30 dark:text-green-400 text-xs font-bold rounded-full uppercase">Corporate</span>
+                        </div>
+                        <p class="text-slate-600 dark:text-slate-400 mb-6 line-clamp-2">Website profil perusahaan
+                            arsitektur dengan galeri portfolio berkualitas tinggi dan animasi halus.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+                <!-- Portfolio Card 4 -->
+                <div
+                    class="group relative bg-neutral-900 border border-white/5 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bbbda536639a?auto=format&fit=crop&w=800&q=80"
+                            alt="Data Analytics"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-white">InsightData Dashboard</h3>
+                            <span
+                                class="px-3 py-1 bg-sky-900/40 text-sky-500 text-xs font-bold rounded-full uppercase">Data</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 line-clamp-2">Visualisasi data real-time dengan performa tinggi
+                            menggunakan teknologi D3.js dan React.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Card 5 -->
+                <div
+                    class="group relative bg-neutral-900 border border-white/5 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1522071823916-5991807d472c?auto=format&fit=crop&w=800&q=80"
+                            alt="Fitness App"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-white">FitLife Mobile App</h3>
+                            <span
+                                class="px-3 py-1 bg-sky-900/40 text-sky-500 text-xs font-bold rounded-full uppercase">App</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 line-clamp-2">Aplikasi kebugaran dengan pelacakan aktivitas harian
+                            dan integrasi smartwatch.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Portfolio Card 6 -->
+                <div
+                    class="group relative bg-neutral-900 border border-white/5 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=80"
+                            alt="Communication Platform"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-white">ConnectChat Business</h3>
+                            <span
+                                class="px-3 py-1 bg-sky-900/40 text-sky-500 text-xs font-bold rounded-full uppercase">Communication</span>
+                        </div>
+                        <p class="text-slate-400 mb-6 line-clamp-2">Platform komunikasi tim internal yang aman dengan
+                            enkripsi end-to-end.</p>
+                        <a href="#"
+                            class="inline-flex items-center text-primary font-bold hover:gap-2 transition-all">View
+                            Website<svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 text-center">
+                <button class="btn-primary">Lihat Semua Projek</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 dark:bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <span class="text-3xl font-800 tracking-tighter text-primary mb-6 block">Premkuy<span
+                            class="text-white">Web</span></span>
+                    <p class="text-slate-400 mb-6 max-w-sm">Solusi terbaik untuk transformasi digital bisnis Anda. Kami
+                        membangun pengalaman website yang luar biasa untuk masa depan.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-500 hover:text-black transition-all hover:scale-110 active:scale-95"
+                            title="Instagram">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://shopee.co.id/premkuy.store"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-500 hover:text-black transition-all hover:scale-110 active:scale-95"
+                            title="Shopee">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4Z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 01-8 0"></path>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/6289502614446"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-sky-500 hover:text-black transition-all hover:scale-110 active:scale-95"
+                            title="WhatsApp">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 11-7.6-11.7 8.5 8.5 0 018.5 7.9z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Navigasi</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Beranda</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                        <li><a href="pricing.html" class="nav-link hover:text-white transition-colors">Harga</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-colors">Portofolio</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Kontak Kami</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li>hello@premkuy.com</li>
+                        <li>+62 895 0261 4446</li>
+                        <li>Subang, Jawa Barat, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-slate-800 text-center text-slate-500 text-sm">
+                <p>&copy; 2026 PremkuyWeb. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Scripts for Vanta.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
